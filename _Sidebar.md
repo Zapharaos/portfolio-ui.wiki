@@ -1,4 +1,0 @@
-- [Project Overview](https://github.com/Zapharaos/portfolio/wiki/Project-Overview): An overview of the project's goals and objectives.
-- [Installation Guide](https://github.com/Zapharaos/portfolio/wiki/Installation-Guide): Instructions for setting up and installing the Portfolio project.
-- [Usage Guide](https://github.com/Zapharaos/portfolio/wiki/Usage-Guide): Detailed instructions on how to use the Portfolio project.
-- [Deployment Guide](https://github.com/Zapharaos/portfolio/wiki/Deployment-Guide): Information on deploying the Portfolio project in production environments.
