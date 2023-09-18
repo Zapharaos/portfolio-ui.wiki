@@ -1,4 +1,4 @@
-# Welcome to the Portfolio Project Wiki
+Welcome to the Portfolio Project Wiki ! 📚 
 
 This wiki contains documentation and information related to the Portfolio project. Please use the following table to navigate to specific sections:
 
