@@ -1,0 +1,1 @@
+**_All components and code were developed by [Matthieu Freitag](https://matthieu-freitag.com/) unless otherwise noted._**
